@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Comunicador CAA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="phrase-bar">
+            <div class="phrase-display" id="phraseDisplay" placeholder="Tu frase aparecerá aquí..."></div>
+            <div class="action-buttons">
+                <button class="btn btn-speak" onclick="speakPhrase()" aria-label="Hablar frase">
+                    🔊 Hablar
+                </button>
+                <button class="btn btn-clear" onclick="clearPhrase()" aria-label="Limpiar frase">
+                    🗑️ Limpiar
+                </button>
+            </div>
+        </header>
+
+        <nav class="categories-nav">
+            <button class="cat-btn active" onclick="filterCategory('todos')">Todos</button>
+            <button class="cat-btn" onclick="filterCategory('personas')">Personas</button>
+            <button class="cat-btn" onclick="filterCategory('acciones')">Acciones</button>
+            <button class="cat-btn" onclick="filterCategory('emociones')">Emociones</button>
+            <button class="cat-btn" onclick="filterCategory('objetos')">Objetos</button>
+            <button class="cat-btn" onclick="filterCategory('lugares')">Lugares</button>
+        </nav>
+
+        <main class="pictograms-grid" id="pictogramsGrid">
+            </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
